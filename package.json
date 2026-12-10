@@ -1,0 +1,39 @@
+{
+  "name": "stl-to-step",
+  "version": "0.1.0",
+  "description": "Convert a triangle mesh (STL) to a STEP AP214 file. Zero dependencies, runs in browsers and Node.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "stl-to-step": "bin/stl-to-step.js"
+  },
+  "files": [
+    "src/",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "stl",
+    "step",
+    "stp",
+    "cad",
+    "3d-printing",
+    "converter",
+    "iso-10303"
+  ],
+  "author": "Jiayi Shen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shenjiayi692-maker/stl-to-step"
+  }
+}

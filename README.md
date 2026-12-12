@@ -28,9 +28,13 @@ Read this before you use it. A STEP file made from a mesh is still a mesh inside
 
 ## Install
 
+The package is not on the npm registry yet. Install it straight from GitHub:
+
 ```sh
-npm install stl-to-step
+npm install github:shenjiayi692-maker/stl-to-step
 ```
+
+Then `import { stlToStep } from 'stl-to-step'` as usual.
 
 ## API
 
@@ -79,8 +83,10 @@ The merge step on its own: takes a flat list of triangle corners `[x,y,z, x,y,z,
 ## CLI
 
 ```sh
-npx stl-to-step input.stl [output.step]
+npx github:shenjiayi692-maker/stl-to-step input.stl [output.step]
 ```
+
+(or `npx stl-to-step …` once it is installed in your project)
 
 Without an output name it writes `input.step` next to the input file. Node only.
 
